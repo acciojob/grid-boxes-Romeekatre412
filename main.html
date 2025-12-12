@@ -1,24 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>CSS Grid Layout</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Grid Layout Table</title>
 </head>
 <body>
 
-<div class="grid-container">
-    <div class="box b1">1</div>
-    <div class="box b2">2</div>
-    <div class="box b3">3</div>
-    <div class="box b4">4</div>
-    <div class="box b5">5</div>
-    <div class="box b6">6</div>
-    <div class="box b7">7</div>
-    <div class="box b8">8</div>
-    <div class="box b9">9</div>
-    <div class="box b10">10</div>
-</div>
+<table>
+    <tr>
+        <td colspan="4">1</td>
+    </tr>
+
+    <tr>
+        <td rowspan="5">2</td>
+        <td>3</td>
+        <td colspan="2">4</td>
+    </tr>
+
+    <tr>
+        <td colspan="2">5</td>
+        <td>6</td>
+    </tr>
+
+    <tr>
+        <td>7</td>
+        <td>8</td>
+        <td>9</td>
+    </tr>
+
+    <tr>
+        <td colspan="3">10</td>
+    </tr>
+</table>
 
 </body>
 </html>
